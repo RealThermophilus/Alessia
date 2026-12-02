@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en-gb"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About Me - Alessia Travel Agency</title><meta name="generator" content="Publii Open-Source CMS for Static Site"><link rel="canonical" href="https://realthermophilus.github.io/Alessia/about-me/"><link rel="alternate" type="application/atom+xml" href="https://realthermophilus.github.io/Alessia/feed.xml" title="Alessia Travel Agency - RSS"><link rel="alternate" type="application/json" href="https://realthermophilus.github.io/Alessia/feed.json" title="Alessia Travel Agency - JSON"><meta property="og:title" content="About Me"><meta property="og:site_name" content="Alessia Travel Agency"><meta property="og:description" content=""><meta property="og:url" content="https://realthermophilus.github.io/Alessia/about-me/"><meta property="og:type" content="article"><link rel="stylesheet" href="https://realthermophilus.github.io/Alessia/assets/css/style.css?v&#x3D;85abad1350dc4c448d26bffbc7174772"><script type="application/ld+json">{"@context":"http://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://realthermophilus.github.io/Alessia/about-me/"},"headline":"About Me","datePublished":"2026-12-02T16:25+01:00","dateModified":"2026-12-02T16:25+01:00","description":"","author":{"@type":"Person","name":"Mauro","url":"https://realthermophilus.github.io/Alessia/authors/mauro/"},"publisher":{"@type":"Organization","name":"Mauro"}}</script><noscript><style>img[loading] {
+                    opacity: 1;
+                }</style></noscript></head><body class="page-template"><script>document.addEventListener("DOMContentLoaded", function () {
+    const logo = document.querySelector(".top .logo");
+    const menu = document.querySelector(".navbar");
+    const titolo = document.querySelector("h1");
+
+    if (!logo || !menu || !titolo) return;
+
+    const home = new URL(logo.href).pathname;
+    if (location.pathname !== home) return;
+
+    const nuovoMenu = document.createElement("nav");
+    nuovoMenu.className = "custom-home-menu";
+
+    menu.querySelectorAll(".navbar__menu a").forEach(link => {
+        nuovoMenu.appendChild(link.cloneNode(true));
+    });
+
+    const sottotitolo = titolo.parentElement.querySelector("p");
+
+    if (sottotitolo) {
+        sottotitolo.insertAdjacentElement("afterend", nuovoMenu);
+    } else {
+        titolo.insertAdjacentElement("afterend", nuovoMenu);
+    }
+
+    menu.style.display = "none";
+
+    const readMore = Array.from(titolo.parentElement.querySelectorAll("a"))
+        .find(link => link.textContent.trim().toLowerCase() === "read more");
+
+    if (readMore) {
+        readMore.style.display = "none";
+    }
+});</script><header class="top js-header"><a class="logo" href="https://realthermophilus.github.io/Alessia/">Alessia Travel Agency</a><nav class="navbar js-navbar" aria-label="Main"><button class="navbar__toggle js-toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li class="active"><a href="https://realthermophilus.github.io/Alessia/about-me/" target="_self">About me</a></li><li><a href="https://realthermophilus.github.io/Alessia/prossime-partenze/" target="_self">Prossime Partenze</a></li><li><a href="https://realthermophilus.github.io/Alessia/contatti/" target="_self">Contatti</a></li></ul></nav></header><main class="page"><article class="content"><div class="hero hero--noimage"><header class="hero__content"><div class="wrapper"><h1>About Me</h1></div></header></div><div class="entry-wrapper content__entry"></div></article></main><footer class="footer"><div class="wrapper"><div class="footer__copyright"><p>Powered by Publii</p></div><button id="backToTop" class="footer__bttop" aria-label="Back to top" title="Back to top"><svg width="20" height="20"><use xlink:href="https://realthermophilus.github.io/Alessia/assets/svg/svg-map.svg#toparrow"/></svg></button></div></footer><script defer="defer" src="https://realthermophilus.github.io/Alessia/assets/js/scripts.min.js?v&#x3D;548663b90e1600fd2c2dd54433d04b71"></script><script>window.publiiThemeMenuConfig={mobileMenuMode:'sidebar',animationSpeed:300,submenuWidth: 'auto',doubleClickTime:500,mobileMenuExpandableSubmenus:true,relatedContainerForOverlayMenuSelector:'.top'};</script><script>var images = document.querySelectorAll('img[loading]');
+        for (var i = 0; i < images.length; i++) {
+            if (images[i].complete) {
+                images[i].classList.add('is-loaded');
+            } else {
+                images[i].addEventListener('load', function () {
+                    this.classList.add('is-loaded');
+                }, false);
+            }
+        }</script></body></html>
